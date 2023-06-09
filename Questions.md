@@ -1,0 +1,1 @@
+- 55v: Between lines 6.19 and 6.20 there are three marks that all appear to have been made by the scribe. They each look like macrons or hyphens, but I don't know what their purpose is. urn:cite2:citebl:burney86imgs.v1:burney_ms_86_f055v@0.3614,0.3149,0.3863,0.04659
